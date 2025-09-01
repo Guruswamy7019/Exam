@@ -39,7 +39,7 @@ export default function Dashboard() {
                         alt='E Learn Logo' 
                     />
                     <span className="text-xl font-bold">
-                        <span className="text-red-500">E</span> Learn
+                        <span className="text-red-500">E</span>    Learn
                     </span>
                 </div>
          
@@ -75,7 +75,7 @@ export default function Dashboard() {
           
           <div className="md:col-span-2 space-y-4">
              
-            <div className="bg-white p-45 rounded-lg shadow">
+            <div className="bg-white p-35 rounded-lg shadow">
                  <h1>  <b>Matter</b></h1>
                  <p>College life is a transformative phase that bridges the gap between adolescence and adulthood. It is a time filled with learning, growth, and unforgettable experiences. Beyond academics, college offers opportunities to develop life skills, build lifelong friendships, and explore new interests. Participating in extracurricular activities, cultural e...</p>
               
